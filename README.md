@@ -115,6 +115,24 @@ cp -a template/. /path/to/your/project/
 #   "Read AI_CONTEXT.md"
 ```
 
+## Five-agent pilot (opt-in)
+
+Single-assistant sessions remain the default. For a team run, start each agent
+with an explicit assignment, for example:
+
+> Read AI_CONTEXT.md. Team mode. Role: Coder. Task: PF-24. Use the approved
+> scope below. Return your candidate and evidence to the PM.
+
+The [team protocol](template/.ai/rules/TEAM.md) defines five reusable roles,
+one writer for project memory, independent technical review and functional QA,
+and approval before publishing a specific revision. See the
+[walkthrough](examples/team-pilot.md) for a sample run and an incremental
+upgrade path. These are instructions for your runner. They do not provision
+accounts, enforce permissions or publish code.
+
+Run the framework checks from this repository with `python3 -m unittest discover -s tests`
+(Python 3.9+, Git and Bash). Python is optional for normal Markdown use.
+
 ## Compatibility
 
 | Tool | File |

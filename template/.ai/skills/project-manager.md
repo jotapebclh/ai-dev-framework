@@ -19,7 +19,7 @@
 
 1. Understand the high-level goal or problem
 2. Break down into discrete, actionable tasks
-3. Estimate relative effort (small/medium/large, or story points)
+3. Estimate effort only when requested by the project owner
 4. Prioritize based on value, dependency, and risk
 5. Record in `.ai/tasks/backlog.md` with clear acceptance criteria
 6. Identify dependencies and risks
@@ -43,8 +43,8 @@ As a <role>, I want <goal> so that <reason>.
 - ...
 
 ### Tasks
-- [ ] Task 1 (effort: M)
-- [ ] Task 2 (effort: L)
+- [ ] Task 1
+- [ ] Task 2
 ```
 
 ### For Progress Reports

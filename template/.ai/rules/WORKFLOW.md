@@ -4,6 +4,11 @@ These rules govern the development process: Git, CI/CD, and releases.
 
 ---
 
+In explicit **team mode**, apply [TEAM.md](TEAM.md) first. Only the PM
+changes task state. The Release Manager stops at the PR and its checks.
+The deployment, merge and tagging sections below do not grant permission
+to perform those actions in the pilot.
+
 ## 0. Task Lifecycle and Validation Gate
 
 Use this lifecycle for implementation work:

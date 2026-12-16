@@ -121,6 +121,25 @@ Before implementing, ask me about any trade-offs you see.
 At the end, include prompt feedback so I can improve future requests.
 ```
 
+### Optional team workflow
+
+Give every agent its own role, task ID, approved scope and project root.
+Use the same [team protocol](rules/TEAM.md) for every repository. Load the
+local config and the project's actual test commands each time. In a desktop
+runner such as OpenBot, first try a read-only run. Ask each agent to report
+the project name, branch, assigned role and test command. Stop if it cannot
+read the intended workspace or sees a different project.
+
+Example assignment:
+
+> Read AI_CONTEXT.md. Team mode. Role: Reviewer. Task: PF-24. Review the
+> supplied candidate against the approved criteria. Return a handoff to the PM.
+
+Keep write permissions and remote credentials scoped in the runner. Supply
+the QA scenarios and reviewer findings as independent messages. The PM
+consolidates them, even if the runner restarts. Routine individual sessions
+keep the existing lifecycle.
+
 ### Using Skills
 
 Skills are optional playbooks for specialized work. Most routine coding should use `AI_CONTEXT.md` plus the relevant `.ai/rules/` files without loading a skill.
