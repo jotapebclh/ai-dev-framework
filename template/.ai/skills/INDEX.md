@@ -4,6 +4,10 @@ Optional playbooks for specialized tasks. Do not load a skill for routine work w
 
 | Skill | Description | Triggers |
 |-------|-------------|----------|
+| [product-manager](product-manager.md) | Product scope, user outcomes and acceptance criteria | product, produto, discovery, critérios de aceite |
+| [functional-testing](functional-testing.md) | Business acceptance and regression evidence | QA, acceptance, teste funcional, regressão |
+| [release-manager](release-manager.md) | Candidate verification, branch publication and PR checks | release, entrega, publicar PR |
+| [agent-handoff](agent-handoff.md) | Transfer a task result between roles | handoff, repasse, passagem de tarefa |
 | [dev](dev.md) | General development — implement features, fix bugs | implement, create, build, develop, implementar, criar, corrigir |
 | [code-review](code-review.md) | Pull request and code quality review | review, code review, PR, audit, revisar, revisão, auditoria |
 | [unit-test](unit-test.md) | Write and review unit tests | test, spec, coverage, jest, vitest, teste, cobertura |

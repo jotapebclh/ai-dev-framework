@@ -7,6 +7,9 @@
 
 ---
 
+In team mode, return the implementation and test evidence to the PM.
+Skip shared task updates in steps 8–10. Never mark your own work accepted.
+
 ## Focus Areas
 
 - Feature implementation
